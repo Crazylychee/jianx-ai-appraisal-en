@@ -1,0 +1,9 @@
+.jianx-auth.json
+.jianx-oauth-pending.json
+.jianx-oauth-listener.json
+*.auth.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
