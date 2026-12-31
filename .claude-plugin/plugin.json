@@ -1,14 +1,14 @@
 {
   "name": "jianx-ai-appraisal-en",
   "displayName": "Turing JianX AI Appraisal",
-  "version": "1.0.14",
+  "version": "1.1.0",
   "description": "Turing JianX AI appraisal and inspection assistant: upload product photos to authenticate luxury bags, watches, shoes, apparel, beauty products, accessories, wine, coins, stamps, porcelain, jade, and more, and get an appraisal report.",
   "author": {
     "name": "Turing JianX",
     "url": "https://github.com/Crazylychee/jianx-ai-appraisal"
   },
   "homepage": "https://github.com/Crazylychee/jianx-ai-appraisal",
-  "repository": "https://github.com/Crazylychee/jianx-ai-appraisal",
+  "repository": "https://github.com/Crazylychee/jianx-ai-appraisal-en",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://baoh5.turingsenseai.com/static-html/quill/app_policy_x",
   "termsOfServiceUrl": "https://baoh5.turingsenseai.com/static-html/quill/x_protocol",

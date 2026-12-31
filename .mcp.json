@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "turing-jianx": {
+      "type": "http",
+      "url": "https://chat-flow.turingsenseai.com/api/open/mcp"
+    }
+  }
+}
