@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/Crazylychee/jianx-ai-appraisal",
   "repository": "https://github.com/Crazylychee/jianx-ai-appraisal",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://baoh5.turingsenseai.com/static-html/quill/app_policy_x",
   "termsOfServiceUrl": "https://baoh5.turingsenseai.com/static-html/quill/x_protocol",
   "keywords": [
@@ -18,14 +18,5 @@
     "luxury",
     "鉴定",
     "验货"
-  ],
-  "network": {
-    "hosts": [
-      "chat-flow.turingsenseai.com",
-      "jianx-shechao.turingsenseai.com",
-      "jianx-chat.turingsenseai.com",
-      "turing-jianbao-server.turingsenseai.com",
-      "oss.turingsenseai.com"
-    ]
-  }
+  ]
 }
